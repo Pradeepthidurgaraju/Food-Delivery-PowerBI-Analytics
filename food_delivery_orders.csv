@@ -1,0 +1,64 @@
+Order_ID,Order_Date,City,Category,Order_Value,Delivery_Time_Mins,Order_Status,Cancel_Reason,Discount_Used,Customer_Rating
+ORD1001,2026-01-05,Bengaluru,Biryani,620,32,Delivered,,Yes,5
+ORD1002,2026-01-08,Hyderabad,Pizza,540,28,Delivered,,No,4
+ORD1003,2026-01-12,Chennai,Groceries,890,45,Delivered,,Yes,4
+ORD1004,2026-01-15,Pune,Snacks,280,22,Delivered,,No,5
+ORD1005,2026-01-19,Mumbai,Desserts,410,58,Cancelled,Delayed,No,
+ORD1006,2026-01-24, Bengaluru,Beverages,320,25,Delivered,,Yes,4
+ORD1007,2026-02-02,Hyderabad,Biryani,750,36,Delivered,,Yes,5
+ORD1008,2026-02-06,Chennai,Pizza,610,52,Cancelled,Delayed,No,
+ORD1009,2026-02-11,Pune,Groceries,1150,41,Delivered,,Yes,4
+ORD1010,2026-02-14,Mumbai,Biryani,840,34,Delivered,,No,5
+ORD1011,2026-02-18,Bengaluru,Groceries,1280,48,Delivered,,Yes,3
+ORD1012,2026-02-22,Hyderabad,Snacks,260,19,Delivered,,No,4
+ORD1013,2026-02-27,Chennai,Beverages,290,30,Cancelled,Out of Stock,No,
+ORD1014,2026-03-04,Pune,Pizza,680,29,Delivered,,Yes,5
+ORD1015,2026-03-09,Mumbai,Groceries,1420,55,Delivered,,Yes,3
+ORD1016,2026-03-14,Bengaluru,Desserts,460,24,Delivered,,No,5
+ORD1017,2026-03-19,Hyderabad,Groceries,980,42,Cancelled,Changed Mind,Yes,
+ORD1018,2026-03-24,Chennai,Biryani,590,31,Delivered,,Yes,4
+ORD1019,2026-03-29,Pune,Beverages,240,21,Delivered,,No,5
+ORD1020,2026-04-03,Mumbai,Snacks,350,61,Cancelled,Delayed,No,
+ORD1021,2026-04-08,Bengaluru,Biryani,710,33,Delivered,,Yes,5
+ORD1022,2026-04-12,Hyderabad,Pizza,490,27,Delivered,,No,4
+ORD1023,2026-04-17,Chennai,Desserts,380,26,Delivered,,Yes,4
+ORD1024,2026-04-22,Pune,Biryani,640,49,Cancelled,Delayed,No,
+ORD1025,2026-04-26,Mumbai,Groceries,1560,44,Delivered,,Yes,4
+ORD1026,2026-05-02,Bengaluru,Pizza,730,30,Delivered,,No,5
+ORD1027,2026-05-07,Hyderabad,Beverages,310,23,Delivered,,Yes,4
+ORD1028,2026-05-12,Chennai,Groceries,1040,47,Delivered,,Yes,3
+ORD1029,2026-05-18,Pune,Snacks,270,20,Delivered,,No,5
+ORD1030,2026-05-23,Mumbai,Desserts,450,53,Cancelled,Out of Stock,No,
+ORD1031,2026-06-01,Bengaluru,Groceries,1350,39,Delivered,,Yes,5
+ORD1032,2026-06-06,Hyderabad,Biryani,820,35,Delivered,,Yes,4
+ORD1033,2026-06-11,Chennai,Pizza,560,29,Delivered,,No,4
+ORD1034,2026-06-16,Pune,Groceries,910,56,Cancelled,Delayed,Yes,
+ORD1035,2026-06-21,Mumbai,Beverages,330,22,Delivered,,No,5
+ORD1036,2026-06-27,Bengaluru,Snacks,290,18,Delivered,,Yes,5
+ORD1037,2026-07-03,Hyderabad,Desserts,420,25,Delivered,,No,4
+ORD1038,2026-07-09,Chennai,Biryani,670,38,Delivered,,Yes,4
+ORD1039,2026-07-15,Pune,Pizza,580,31,Delivered,,Yes,5
+ORD1040,2026-07-21,Mumbai,Biryani,790,62,Cancelled,Delayed,No,
+ORD1041,2026-08-02,Bengaluru,Beverages,360,24,Delivered,,No,4
+ORD1042,2026-08-08,Hyderabad,Groceries,1190,43,Delivered,,Yes,4
+ORD1043,2026-08-14,Chennai,Snacks,250,20,Delivered,,No,5
+ORD1044,2026-08-19,Pune,Desserts,440,28,Delivered,,Yes,4
+ORD1045,2026-08-25,Mumbai,Pizza,690,46,Delivered,,No,3
+ORD1046,2026-09-03,Bengaluru,Biryani,780,34,Delivered,,Yes,5
+ORD1047,2026-09-09,Hyderabad,Pizza,520,51,Cancelled,Changed Mind,No,
+ORD1048,2026-09-15,Chennai,Groceries,1110,40,Delivered,,Yes,4
+ORD1049,2026-09-21,Pune,Biryani,630,32,Delivered,,No,5
+ORD1050,2026-09-27,Mumbai,Groceries,1490,49,Delivered,,Yes,4
+ORD1051,2026-10-04,Bengaluru,Desserts,470,26,Delivered,,No,5
+ORD1052,2026-10-10,Hyderabad,Snacks,280,21,Delivered,,Yes,4
+ORD1053,2026-10-16,Chennai,Beverages,340,27,Delivered,,No,4
+ORD1054,2026-10-22,Pune,Groceries,1020,54,Cancelled,Out of Stock,Yes,
+ORD1055,2026-10-28,Mumbai,Biryani,860,35,Delivered,,Yes,5
+ORD1056,2026-11-05,Bengaluru,Pizza,650,29,Delivered,,No,4
+ORD1057,2026-11-11,Hyderabad,Biryani,740,37,Delivered,,Yes,5
+ORD1058,2026-11-17,Chennai,Desserts,430,24,Delivered,,No,5
+ORD1059,2026-11-23,Pune,Snacks,300,22,Delivered,,Yes,4
+ORD1060,2026-12-01,Mumbai,Beverages,310,59,Cancelled,Delayed,No,
+ORD1005,2026-01-19,Mumbai,Desserts,410,58,Cancelled,Delayed,No,
+ORD1012,2026-02-22,Hyderabad,Snacks,260,19,Delivered,,No,4
+ORD1020,2026-04-03,Mumbai,Snacks,350,61,Cancelled,Delayed,No,
